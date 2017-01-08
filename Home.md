@@ -1,10 +1,10 @@
 # Java 8 Concurrent Collections Diagram
 
-Diagram that summarieses the concurrent collections in Java.
+Diagram that summarieses the concurrent collections in Java. I originally produced this when studying for my Java 7 exam, but find I refer to it when at work, so I thought I would share it. Any suggestions/corrections/etc, please raise an issue or tweet me @jaymoid.
 
-You may find this usefuly if you are studying for your Java SE Certification (OCP 7 or 8), of if you're unsure what concurrent collection best fits your application.
+[https://github.com/jaymoid/JavaConcurrentCollectionsDiagram/blob/master/Java%208%20ConcurrentCollections.svg](SVG version)
 
-I originally produced this when studying for my Java 7 exam, but find I refer to it when at work, so I thought I would share it. Any suggestions/corrections/etc, please raise an issue or tweet me @jaymoid.
+[https://github.com/jaymoid/JavaConcurrentCollectionsDiagram/blob/master/Java%208%20ConcurrentCollections.png](PNG version)
 
 Thanks ~ James
 
