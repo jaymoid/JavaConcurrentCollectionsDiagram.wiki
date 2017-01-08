@@ -2,9 +2,9 @@
 
 Diagram that summarieses the concurrent collections in Java. I originally produced this when studying for my Java 7 exam, but find I refer to it when at work, so I thought I would share it. Any suggestions/corrections/etc, please raise an issue or tweet me @jaymoid.
 
-[https://github.com/jaymoid/JavaConcurrentCollectionsDiagram/blob/master/Java%208%20ConcurrentCollections.svg](SVG version)
+[SVG version](https://github.com/jaymoid/JavaConcurrentCollectionsDiagram/blob/master/Java%208%20ConcurrentCollections.svg)
 
-[https://github.com/jaymoid/JavaConcurrentCollectionsDiagram/blob/master/Java%208%20ConcurrentCollections.png](PNG version)
+[PNG version](https://github.com/jaymoid/JavaConcurrentCollectionsDiagram/blob/master/Java%208%20ConcurrentCollections.png)
 
 Thanks ~ James
 
