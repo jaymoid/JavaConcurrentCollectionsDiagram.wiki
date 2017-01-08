@@ -1,4 +1,4 @@
-Java 8 Concurrent Collections Diagram
+# Java 8 Concurrent Collections Diagram
 
 Diagram that summarieses the concurrent collections in Java.
 
