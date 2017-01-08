@@ -8,5 +8,5 @@ I originally produced this when studying for my Java 7 exam, but find I refer to
 
 Thanks ~ James
 
-
-
+p.s. the SVG version has working links, and is better quality (but has a larger filesize).
+![](https://github.com/jaymoid/JavaConcurrentCollectionsDiagram/blob/master/Java%208%20ConcurrentCollections.png?raw=true)
